@@ -2,7 +2,7 @@
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
 # Last updated: 2026-12-22
-# Total domains: 203
+# Total domains: 205
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
@@ -220,3 +220,7 @@ metrics2.data.hicloud.com
 tracking.miui.com
 data.mistat.xiaomi.com
 sdkconfig.ad.xiaomi.com
+
+# Custom Blocked Domains
+faphouse.com
+www.faphouse.com
