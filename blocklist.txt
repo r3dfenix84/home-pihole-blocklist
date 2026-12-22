@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-21
-# Total domains: 180
+# Last updated: 2026-12-22
+# Total domains: 203
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (32) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (45) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -41,8 +41,21 @@ samba.tv
 api.cid.samba.tv
 events.cid.samba.tv
 alphonso.tv
+acr-ca-prd.samsungcloud.tv
+acr-us-prd.samsungcloud.tv
+acr0.samsungcloudsolution.com
+nmetrics.samsung.com
+devicelog.samsungcloudsolution.net
+lgads.tv
+lgsmartad.com
+ads.lgtvcommon.com
+adts.lgtvcommon.com
+videoads.lgtvcommon.com
+acr.roku.com
+analytics.roku.com
+adservices.roku.com
 
-# --- Mobile Ad Networks & App Trackers (34) ---
+# --- Mobile Ad Networks & App Trackers (39) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -77,8 +90,13 @@ inner-active.mobi
 adcolony.com
 adc3-launch.adcolony.com
 events3alt.adcolony.com
+t.appsflyer.com
+mintegral.com
+liftoff.io
+smaato.net
+startappservice.com
 
-# --- Web Ad & Analytics Trackers (73) ---
+# --- Web Ad & Analytics Trackers (78) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -152,6 +170,11 @@ zemanta.com
 amazon-adsystem.com
 c.amazon-adsystem.com
 s.amazon-adsystem.com
+teads.tv
+tapad.com
+id5-sync.com
+innovid.com
+aa.agkn.com
 
 # --- Social Media Ad/Pixel Endpoints (22) ---
 ads.tiktok.com
