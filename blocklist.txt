@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-22
-# Total domains: 207
+# Last updated: 2026-12-23
+# Total domains: 229
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (45) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (53) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -54,8 +54,16 @@ videoads.lgtvcommon.com
 acr.roku.com
 analytics.roku.com
 adservices.roku.com
+samsungtvads.com
+event-tracking.samsung.com
+cdpbeacon.lgtvcommon.com
+cdpbeacon2.lgtvcommon.com
+rdx2.lgtvsdp.com
+pixel.web.roku.com
+ads.rokuapi.net
+traces.sr.roku.com
 
-# --- Mobile Ad Networks & App Trackers (39) ---
+# --- Mobile Ad Networks & App Trackers (44) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -95,8 +103,13 @@ mintegral.com
 liftoff.io
 smaato.net
 startappservice.com
+launches.appsflyer.com
+conversions.appsflyer.com
+moloco.com
+adtiming.com
+pangle.io
 
-# --- Web Ad & Analytics Trackers (78) ---
+# --- Web Ad & Analytics Trackers (86) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -175,6 +188,14 @@ tapad.com
 id5-sync.com
 innovid.com
 aa.agkn.com
+sovrn.com
+lijit.com
+contextweb.com
+crazyegg.com
+imrworldwide.com
+crwdcntrl.net
+popads.net
+propellerads.com
 
 # --- Social Media Ad/Pixel Endpoints (22) ---
 ads.tiktok.com
@@ -200,7 +221,7 @@ static.ads-twitter.com
 an.facebook.com
 pixel.facebook.com
 
-# --- OS & Device Telemetry (19) ---
+# --- OS & Device Telemetry (20) ---
 vortex.data.microsoft.com
 vortex-win.data.microsoft.com
 telemetry.microsoft.com
@@ -220,6 +241,7 @@ metrics2.data.hicloud.com
 tracking.miui.com
 data.mistat.xiaomi.com
 sdkconfig.ad.xiaomi.com
+tracking.intl.miui.com
 
 # Custom Blocked Domains
 faphouse.com
