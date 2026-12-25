@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-24
-# Total domains: 262
+# Last updated: 2026-12-25
+# Total domains: 285
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (62) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (70) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -71,8 +71,16 @@ ads.z.data.roku.com
 roku.adsmeasurement.com
 lgads.adsmeasurement.com
 rdx2.nextlgsdp.com
+ads-cf-us-east-1.delivery.roku.com
+ads-cf-us-east-2.delivery.roku.com
+ads-cf-us-west-2.delivery.roku.com
+ads-us-east-1.delivery.roku.com
+ads-us-west-2.delivery.roku.com
+adx.z.data.roku.com
+analytics.bigdata.samsung.com
+device-metrics-us-ud.amazon.com
 
-# --- Mobile Ad Networks & App Trackers (49) ---
+# --- Mobile Ad Networks & App Trackers (57) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -122,8 +130,16 @@ ad.intl.xiaomi.com
 tracking.eu.miui.com
 ads-api.vivo.com
 mobileanalytics.us-east-1.amazonaws.com
+ad.miui.com
+ad.eu.xiaomi.com
+adv.sec.miui.com
+adv.sec.intl.miui.com
+nmetrics.samsungmobile.com
+mads.amazon.com
+mobfox.com
+pubnative.net
 
-# --- Web Ad & Analytics Trackers (97) ---
+# --- Web Ad & Analytics Trackers (103) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -221,8 +237,14 @@ smartclip.net
 bat.bing.com
 ads.yahoo.com
 analytics.yahoo.com
+criteo.net
+adap.tv
+celtra.com
+turn.com
+quantcount.com
+steelhouse.com
 
-# --- Social Media Ad/Pixel Endpoints (22) ---
+# --- Social Media Ad/Pixel Endpoints (23) ---
 ads.tiktok.com
 analytics.tiktok.com
 ads-api.tiktok.com
@@ -245,6 +267,7 @@ analytics.twitter.com
 static.ads-twitter.com
 an.facebook.com
 pixel.facebook.com
+snapads.com
 
 # --- OS & Device Telemetry (20) ---
 vortex.data.microsoft.com
