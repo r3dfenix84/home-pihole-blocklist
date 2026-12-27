@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-26
-# Total domains: 313
+# Last updated: 2026-12-27
+# Total domains: 337
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (77) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (87) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -86,8 +86,18 @@ apu.samsungelectronics.com
 upu.samsungelectronics.com
 ca-ad-lgsmartad-com.aws-prd.net
 ir-ca.amazon-adsystem.com
+ca-info-lgsmartad-com.aws-prd.net
+ca-rdx2-lgtvsdp-com.aws-prd.net
+advertising.us-east-1.msc.roku.com
+advertising-v3.us-east-1.msc.roku.com
+userdata.sr.roku.com
+bpu.samsungelectronics.com
+cpu.samsungelectronics.com
+dpu.samsungelectronics.com
+kpu.samsungelectronics.com
+samsungca.api.useinsider.com
 
-# --- Mobile Ad Networks & App Trackers (65) ---
+# --- Mobile Ad Networks & App Trackers (73) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -153,8 +163,16 @@ ads.heytapmobile.com
 rayjump.com
 applvn.com
 pangleglobal.com
+mistat.xiaomi.com
+stat.xiaomi.com
+tracker.ai.xiaomi.com
+wtradv.market.xiaomi.com
+mqs-log.miui.com
+ads.heytapmobi.com
+adsfs.oppomobile.com
+adlog.vivo.com
 
-# --- Web Ad & Analytics Trackers (112) ---
+# --- Web Ad & Analytics Trackers (118) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -267,6 +285,12 @@ sonobi.com
 undertone.com
 eyeota.net
 simpli.fi
+acuityads.com
+acuityplatform.com
+adcash.com
+smaato.com
+moat.com
+outbrainimg.com
 
 # --- Social Media Ad/Pixel Endpoints (23) ---
 ads.tiktok.com
