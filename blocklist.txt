@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-27
-# Total domains: 337
+# Last updated: 2026-12-28
+# Total domains: 363
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (87) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (104) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -96,8 +96,25 @@ cpu.samsungelectronics.com
 dpu.samsungelectronics.com
 kpu.samsungelectronics.com
 samsungca.api.useinsider.com
+samsungcanada.demdex.net
+samsungcanada.tt.omtrdc.net
+samsungnorthamerica.sc.omtrdc.net
+samsungelectronicsamericainc.demdex.net
+samsung.demdex.net
+xpu.samsungelectronics.com
+ypu.samsungelectronics.com
+zpu.samsungelectronics.com
+na-ad-lgsmartad-com.aws-prd.net
+na-info-lgsmartad-com.aws-prd.net
+us-ad-lgsmartad-com.aws-prd.net
+us-info-lgsmartad-com.aws-prd.net
+us-rdx2-lgtvsdp-com.aws-prd.net
+aax-ott.amazon-adsystem.com
+aax-ott-sdk.amazon-adsystem.com
+aax-us-east-ott.amazon-adsystem.com
+aax-us-west-ott.amazon-adsystem.com
 
-# --- Mobile Ad Networks & App Trackers (73) ---
+# --- Mobile Ad Networks & App Trackers (78) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -171,6 +188,11 @@ mqs-log.miui.com
 ads.heytapmobi.com
 adsfs.oppomobile.com
 adlog.vivo.com
+mistat.intl.xiaomi.com
+stat.miui.com
+adx.tv.mi.com
+adx-union-us.heytapmobile.com
+ads.cloud.huawei.com
 
 # --- Web Ad & Analytics Trackers (118) ---
 taboola.com
@@ -292,7 +314,7 @@ smaato.com
 moat.com
 outbrainimg.com
 
-# --- Social Media Ad/Pixel Endpoints (23) ---
+# --- Social Media Ad/Pixel Endpoints (25) ---
 ads.tiktok.com
 analytics.tiktok.com
 ads-api.tiktok.com
@@ -316,6 +338,8 @@ static.ads-twitter.com
 an.facebook.com
 pixel.facebook.com
 snapads.com
+ads.us.tiktok.com
+analytics.us.tiktok.com
 
 # --- OS & Device Telemetry (20) ---
 vortex.data.microsoft.com
