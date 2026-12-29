@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-28
-# Total domains: 363
+# Last updated: 2026-12-29
+# Total domains: 388
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (104) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (123) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -113,8 +113,27 @@ aax-ott.amazon-adsystem.com
 aax-ott-sdk.amazon-adsystem.com
 aax-us-east-ott.amazon-adsystem.com
 aax-us-west-ott.amazon-adsystem.com
+log-1.samsungacr.com
+log-2.samsungacr.com
+log-ingestion-eu.samsungacr.com
+samsungadhub.com
+ad.samsungadhub.com
+rd.samsungadhub.com
+samsungus.tt.omtrdc.net
+samsungusa.api.useinsider.com
+samsungtv-d.openx.net
+us.lgsmartad.com
+us.cdpbeacon.lgtvcommon.com
+preferences.cid.samba.tv
+platform.cid.samba.tv
+midland.logs.roku.com
+liberty.logs.roku.com
+mobile.logs.roku.com
+collect.myhomescreen.tv
+aax-ott-c2s.amazon-adsystem.com
+aax-us-west-ott-events.amazon-adsystem.com
 
-# --- Mobile Ad Networks & App Trackers (78) ---
+# --- Mobile Ad Networks & App Trackers (82) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -193,8 +212,12 @@ stat.miui.com
 adx.tv.mi.com
 adx-union-us.heytapmobile.com
 ads.cloud.huawei.com
+mitv.tracking.intl.miui.com
+api.collect.data.intl.miui.com
+data.mistat.intl.xiaomi.com
+sdkconfig.ad.intl.xiaomi.com
 
-# --- Web Ad & Analytics Trackers (118) ---
+# --- Web Ad & Analytics Trackers (120) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -313,6 +336,8 @@ adcash.com
 smaato.com
 moat.com
 outbrainimg.com
+adform.net
+adition.com
 
 # --- Social Media Ad/Pixel Endpoints (25) ---
 ads.tiktok.com
