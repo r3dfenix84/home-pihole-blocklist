@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-29
-# Total domains: 388
+# Last updated: 2026-12-30
+# Total domains: 409
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (123) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (130) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -132,8 +132,15 @@ mobile.logs.roku.com
 collect.myhomescreen.tv
 aax-ott-c2s.amazon-adsystem.com
 aax-us-west-ott-events.amazon-adsystem.com
+samsung-com.112.2o7.net
+tracking.americas.business.samsung.com
+samsung.attn.tv
+aax-audio.amazon-adsystem.com
+aax-cpm.amazon-adsystem.com
+aax-us-east-rtb.amazon-adsystem.com
+aax-us-west-rtb.amazon-adsystem.com
 
-# --- Mobile Ad Networks & App Trackers (82) ---
+# --- Mobile Ad Networks & App Trackers (86) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -216,8 +223,12 @@ mitv.tracking.intl.miui.com
 api.collect.data.intl.miui.com
 data.mistat.intl.xiaomi.com
 sdkconfig.ad.intl.xiaomi.com
+sdkconfig.xiaomi.com
+sdkconfig.intl.xiaomi.com
+inmobicdn.net
+log-abroad.avlyun.sec.miui.com
 
-# --- Web Ad & Analytics Trackers (120) ---
+# --- Web Ad & Analytics Trackers (128) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -338,6 +349,14 @@ moat.com
 outbrainimg.com
 adform.net
 adition.com
+appnexus.com
+adtech.de
+seedtag.com
+loopme.me
+mouseflow.com
+inspectlet.com
+emxdgt.com
+admixer.net
 
 # --- Social Media Ad/Pixel Endpoints (25) ---
 ads.tiktok.com
@@ -366,7 +385,7 @@ snapads.com
 ads.us.tiktok.com
 analytics.us.tiktok.com
 
-# --- OS & Device Telemetry (20) ---
+# --- OS & Device Telemetry (22) ---
 vortex.data.microsoft.com
 vortex-win.data.microsoft.com
 telemetry.microsoft.com
@@ -387,6 +406,8 @@ tracking.miui.com
 data.mistat.xiaomi.com
 sdkconfig.ad.xiaomi.com
 tracking.intl.miui.com
+data.hicloud.com
+dt.hicloud.com
 
 # Custom Blocked Domains
 faphouse.com
