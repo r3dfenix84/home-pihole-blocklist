@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2026-12-30
-# Total domains: 409
+# Last updated: 2026-12-31
+# Total domains: 431
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (130) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (141) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -139,8 +139,19 @@ aax-audio.amazon-adsystem.com
 aax-cpm.amazon-adsystem.com
 aax-us-east-rtb.amazon-adsystem.com
 aax-us-west-rtb.amazon-adsystem.com
+ca.ad.lgsmartad.com
+ca.info.lgsmartad.com
+ca.lgsmartad.com
+ca.rdx2.lgtvsdp.com
+ca.rdx2.nextlgsdp.com
+ca.acr.roku.com
+ca-service.acr.roku.com
+ad-server.samsungads.com
+ad-tracker.samsungads.com
+tvp-ads-log.samsungads.com
+us.event-tracking.samsung.com
 
-# --- Mobile Ad Networks & App Trackers (86) ---
+# --- Mobile Ad Networks & App Trackers (89) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -227,8 +238,11 @@ sdkconfig.xiaomi.com
 sdkconfig.intl.xiaomi.com
 inmobicdn.net
 log-abroad.avlyun.sec.miui.com
+metrics.dt.hicloud.com
+tracking-adnet.vivo.com.cn
+tracking-data.platform.hihonorcloud.com
 
-# --- Web Ad & Analytics Trackers (128) ---
+# --- Web Ad & Analytics Trackers (134) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -357,8 +371,14 @@ mouseflow.com
 inspectlet.com
 emxdgt.com
 admixer.net
+heapanalytics.com
+clarity.ms
+contentsquare.net
+luckyorange.com
+mc.yandex.ru
+stats.wp.com
 
-# --- Social Media Ad/Pixel Endpoints (25) ---
+# --- Social Media Ad/Pixel Endpoints (27) ---
 ads.tiktok.com
 analytics.tiktok.com
 ads-api.tiktok.com
@@ -384,6 +404,8 @@ pixel.facebook.com
 snapads.com
 ads.us.tiktok.com
 analytics.us.tiktok.com
+pixel-config.reddit.com
+events.redditmedia.com
 
 # --- OS & Device Telemetry (22) ---
 vortex.data.microsoft.com
