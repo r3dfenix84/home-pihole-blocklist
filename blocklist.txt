@@ -1,14 +1,14 @@
 # Home Pi-hole Blocklist - custom ad, tracker and telemetry domains
 # Maintained for Luan's two Pi-hole v6 containers (10.10.20.11 and 10.10.20.12)
 # Source: https://github.com/r3dfenix84/home-pihole-blocklist
-# Last updated: 2027-01-01
-# Total domains: 453
+# Last updated: 2027-01-02
+# Total domains: 475
 # Format: one lowercase domain per line (Pi-hole exact-match domain list)
 #
 # Deliberately excluded to avoid breakage: YouTube/Google services, streaming playback,
 # Apple/iCloud, Microsoft sign-in and Windows Update, shopping checkouts, banking.
 
-# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (146) ---
+# --- Smart TV & Streaming Telemetry (Samsung, LG, Roku, Fire TV, Vizio, Sony) (149) ---
 samsungads.com
 config.samsungads.com
 ads.samsungads.com
@@ -155,8 +155,11 @@ blog-advertising-v2.us-east-1.msc.roku.com
 samsung.appnext.com
 analytics.samsungedo.com
 ads.tiktok.tv
+ads.vizio.com
+aax-dtb-cf.amazon-adsystem.com
+aax-us-east-dtb.amazon-adsystem.com
 
-# --- Mobile Ad Networks & App Trackers (95) ---
+# --- Mobile Ad Networks & App Trackers (103) ---
 applovin.com
 rt.applovin.com
 ms.applovin.com
@@ -252,8 +255,16 @@ data-ads.realmemobile.com
 ads-dra.platform.hihonorcloud.com
 startapp.com
 appsflyer.com
+attr.appsflyer.com
+inapps.appsflyer.com
+gcdsdk.appsflyer.com
+a.applvn.com
+adx-op-sg.heytapmobile.com
+asia-adlog.vivoglobal.com
+logupdate.avlyun.sec.miui.com
+adx-dra.op.hicloud.com
 
-# --- Web Ad & Analytics Trackers (141) ---
+# --- Web Ad & Analytics Trackers (149) ---
 taboola.com
 cdn.taboola.com
 trc.taboola.com
@@ -395,8 +406,16 @@ dotomi.com
 flashtalking.com
 cxense.com
 chartbeat.com
+zedo.com
+adtech.com
+kargo.com
+stackadapt.com
+districtm.ca
+improvedigital.com
+liveintent.com
+comscore.com
 
-# --- Social Media Ad/Pixel Endpoints (31) ---
+# --- Social Media Ad/Pixel Endpoints (34) ---
 ads.tiktok.com
 analytics.tiktok.com
 ads-api.tiktok.com
@@ -428,6 +447,9 @@ ads-va.tiktok.com
 analytics-i18n.tiktok.com
 ad.tiktokv.com
 adsapi.snapchat.com
+pixel.reddit.com
+log.pinterest.com
+ads-api.twitter.com
 
 # --- OS & Device Telemetry (22) ---
 vortex.data.microsoft.com
